@@ -1,5 +1,8 @@
 # Direct Message Exporter (Firefox)
 
+**Disclaimer: The enitre project has been written by claude.**
+
+
 Exports the Instagram DM conversation you are currently viewing to a local JSON and/or text file.
 
 ## Load it
@@ -10,4 +13,3 @@ Exports the Instagram DM conversation you are currently viewing to a local JSON 
 
 Files are saved to your Downloads folder. Nothing is sent anywhere except to instagram.com
 (using your own logged-in session) to read your own messages.
-**Disclaimer: The enitre project has been written by claude.**
