@@ -1,0 +1,27 @@
+{
+  "manifest_version": 2,
+  "name": "Direct Message Exporter",
+  "version": "1.0.0",
+  "description": "Export the Instagram conversation you are viewing to a local JSON or text file.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "direct-message-exporter@local",
+      "strict_min_version": "109.0"
+    }
+  },
+  "icons": { "48": "icons/icon.svg", "96": "icons/icon.svg" },
+  "permissions": ["activeTab", "downloads", "*://www.instagram.com/*"],
+  "browser_action": {
+    "default_title": "Direct Message Exporter",
+    "default_popup": "popup/popup.html",
+    "default_icon": "icons/icon.svg"
+  },
+  "background": { "scripts": ["background.js"], "persistent": true },
+  "content_scripts": [
+    {
+      "matches": ["*://www.instagram.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

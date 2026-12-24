@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Direct Message Exporter</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <h1>Direct Message Exporter</h1>
+
+    <p id="context" class="context">Checking this tab…</p>
+
+    <label for="range">Time range</label>
+    <select id="range">
+      <option value="day">Last 24 hours</option>
+      <option value="week" selected>Last 7 days</option>
+      <option value="month">Last 30 days</option>
+      <option value="quarter">Last 3 months</option>
+      <option value="year">Last year</option>
+      <option value="all">All time</option>
+    </select>
+
+    <label for="format">File format</label>
+    <select id="format">
+      <option value="json" selected>JSON</option>
+      <option value="text">Readable text (.txt)</option>
+      <option value="both">Both</option>
+    </select>
+
+    <button id="exportBtn" type="button" disabled>Export</button>
+
+    <section id="progress" class="progress" hidden aria-live="polite">
+      <div id="bar" class="bar"><div id="fill" class="fill"></div></div>
+      <p id="statusText" class="status"></p>
+      <p id="detailText" class="detail"></p>
+      <button id="cancelBtn" type="button" class="link" hidden>Cancel export</button>
+    </section>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
